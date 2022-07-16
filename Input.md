@@ -1,18 +1,31 @@
 # Input
 
-## Direct data as arguments
+## Source
+
+### Direct data as arguments
 
 * echo "STRING"
 
-## Files as arguments
+### Files as arguments
 
 * ls FILES
 
-## STDIN (implicit)
+### STDIN (implicit)
 
 * wc
 
-## STDIN (explicit)
+### STDIN (explicit)
 
 * cat -
 * tar cf -
+
+## Format indication
+
+### A single fixed format
+
+### Command line option
+
+* tar -j: bz2
+
+### Auto detection
+
