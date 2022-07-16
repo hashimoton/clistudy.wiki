@@ -1,0 +1,1 @@
+Various designs of command line tool interface such as naming conventions, common options, and input/output methods.
