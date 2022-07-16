@@ -1,4 +1,4 @@
-# Tool Names
+# Name
 
 ## Abbreviations
 
@@ -18,9 +18,19 @@
 * GNU commands
   * gawk
   * gcc
+* Java tools
+  * jps
+  * jstack
 
 ## Symbols
 
 * .
 * :
+* [
 * g++
+
+## Upper case / Lower case
+
+
+
+
