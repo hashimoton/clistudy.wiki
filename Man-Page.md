@@ -2,6 +2,8 @@
 
 ## NAME
 
+  command_name - one line description
+
 ## SYNOPSYS
 
 ## DESCRIPTION
