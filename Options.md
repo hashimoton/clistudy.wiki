@@ -15,4 +15,13 @@
 * tar xvf
 * yum install
 
+## Reverse / Deny
+
+### Upper case
+
+### -v
+
+* grep -v KEYWORD
+
+
 
