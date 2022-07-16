@@ -13,5 +13,6 @@
 
 * git commit
 * tar xvf
+* yum install
 
 
