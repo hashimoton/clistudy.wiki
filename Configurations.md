@@ -1,11 +1,16 @@
 # Configurations
 
-## /etc
+## Location
+
+### /etc
 
 * ccze: /etc/ccze
 
-## $HOME/.file
+### $HOME/.file
 
 * vim: .vimrc
 
+## Format
 
+* Unique formats
+* YAML
